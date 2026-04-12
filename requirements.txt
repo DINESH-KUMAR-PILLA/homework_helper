@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Cogninest AI – NL2SQL Intern Assignment
+# Python 3.10+ required
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Vanna AI 2.0 with OpenAI integration
+# NOTE: there is no [sqlite] extra – SQLite support is built into the base package
+vanna[openai]>=2.0.0
+
+# OpenAI SDK (required by OpenAILlmService)
+openai>=1.0.0
+
+# FastAPI + ASGI server
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# Data + visualisation
+pandas>=2.0.0
+plotly>=5.20.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Type-checking helpers (stdlib backport for Python < 3.11)
+typing-extensions>=4.9.0
