@@ -299,3 +299,4 @@ uvicorn main:app --port 8000
 ---
 
 *Submitted by: [Your Name] | Cogninest AI Intern Assignment | April 2026*
+# homework_helperr
